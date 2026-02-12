@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-mz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscrição Recebida | Bantu Academy</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --primary: #6366f1;
+            --primary-dark: #4f46e5;
+            --success: #22c55e;
+            --secondary: #f97316;
+            --bg: #f8fafc;
+            --card: #ffffff;
+            --text-main: #1e293b;
+            --text-muted: #64748b;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+        }
+
+        body {
+            background-color: var(--bg);
+            color: var(--text-main);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .thank-you-card {
+            background: var(--card);
+            max-width: 550px;
+            width: 100%;
+            padding: 60px 40px;
+            border-radius: 32px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.05);
+            animation: slideUp 0.6s ease-out;
+            border: 1px solid rgba(0,0,0,0.03);
+        }
+
+        /* Animação do Checkmark */
+        .success-animation {
+            margin: 0 auto 30px;
+        }
+
+        .checkmark-circle {
+            width: 100px;
+            height: 100px;
+            background: #dcfce7;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            color: var(--success);
+            font-size: 3.5rem;
+            animation: scaleIn 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 15px;
+            letter-spacing: -0.02em;
+        }
+
+        p {
+            color: var(--text-muted);
+            line-height: 1.6;
+            margin-bottom: 40px;
+        }
+
+        /* Próximos Passos */
+        .steps-container {
+            background: #f1f5f9;
+            border-radius: 20px;
+            padding: 25px;
+            text-align: left;
+            margin-bottom: 40px;
+        }
+
+        .steps-container h3 {
+            font-size: 1rem;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .step-item {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 12px;
+            font-size: 0.95rem;
+            color: var(--text-main);
+        }
+
+        .step-item i {
+            color: var(--success);
+            font-weight: 800;
+        }
+
+        /* Botões */
+        .button-group {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        .btn {
+            padding: 16px 24px;
+            border-radius: 14px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .btn-home {
+            background: #e2e8f0;
+            color: var(--text-main);
+        }
+
+        .btn-home:hover {
+            background: #cbd5e1;
+            transform: translateY(-2px);
+        }
+
+        .btn-whatsapp {
+            background: #25d366;
+            color: white;
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.2);
+        }
+
+        .btn-whatsapp:hover {
+            background: #1da851;
+            transform: translateY(-2px);
+            box-shadow: 0 15px 25px rgba(37, 211, 102, 0.3);
+        }
+
+        /* Animações Keyframes */
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes scaleIn {
+            from { transform: scale(0); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        /* Mobile */
+        @media (max-width: 480px) {
+            .button-group {
+                grid-template-columns: 1fr;
+            }
+            .thank-you-card {
+                padding: 40px 25px;
+            }
+            h1 { font-size: 1.8rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="thank-you-card">
+        <div class="success-animation">
+            <div class="checkmark-circle">
+                <i class="ri-checkbox-circle-fill"></i>
+            </div>
+        </div>
+
+        <h1>Inscrição Enviada!</h1>
+        <p>Parabéns por dar o primeiro passo na <strong>Bantu Academy</strong>. Recebemos os seus dados e estamos muito entusiasmados por tê-lo connosco.</p>
+
+        <div class="steps-container">
+            <h3><i class="ri-list-check-3"></i> O que acontece agora?</h3>
+            <div class="step-item">
+                <i class="ri-check-line"></i>
+                <span>A nossa equipa analisará os seus dados em até 24h.</span>
+            </div>
+            <div class="step-item">
+                <i class="ri-check-line"></i>
+                <span>Enviaremos uma mensagem via WhatsApp para validar a vaga.</span>
+            </div>
+            <div class="step-item">
+                <i class="ri-check-line"></i>
+                <span>Prepare a cópia do seu BI e 2 fotos tipo-passe.</span>
+            </div>
+        </div>
+
+        <div class="button-group">
+            <a href="index.html" class="btn btn-home">
+                <i class="ri-arrow-left-line"></i> Início
+            </a>
+            <a href="https://wa.me/258876499500" class="btn btn-whatsapp" target="_blank">
+                <i class="ri-whatsapp-line"></i> Confirmar
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>
